@@ -1,0 +1,38 @@
+# 환경변수 (API 키 포함)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 데이터 캐시
+data/cache/
+*.pkl
+
+# 로그
+logs/
+
+# 커버리지
+.coverage
+htmlcov/
+
+# pytest
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Playwright MCP logs
+.playwright-mcp/
+
+# KIS 토큰 캐시
+.kis_token.json
